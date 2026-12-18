@@ -342,7 +342,7 @@ section{padding:100px 0;position:relative}
       <li><a href="#contact">Contact</a></li>
     </ul>
     <div class="nav-right">
-      <a class="btn btn-primary nav-call" href="#" data-gmail data-user="workshop" data-domain="amc.co.nz" data-su="Engineering%20job%20enquiry" aria-label="Email the AMC Engineering Ltd workshop"><svg class="icon"><use href="#i-mail"/></svg><span class="label email-label">workshop@amc.co.nz</span></a>
+      <a class="btn btn-primary nav-call" href="mailto:workshop@amc.co.nz?subject=Engineering%20job%20enquiry" aria-label="Email the AMC Engineering Ltd workshop"><svg class="icon"><use href="#i-mail"/></svg><span class="label email-label">workshop@amc.co.nz</span></a>
       <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
       </button>
@@ -370,7 +370,7 @@ section{padding:100px 0;position:relative}
       <div>
         <p class="lead">Stainless, aluminium and sheet steel work, structural engineering and certified welding, from our Havelock North and Waipukurau workshops, with a trade shop on Takapau Road.</p>
         <div class="hero-ctas">
-          <a class="btn btn-primary" href="#" data-gmail data-user="workshop" data-domain="amc.co.nz" data-su="Engineering%20job%20enquiry"><svg class="icon"><use href="#i-mail"/></svg><span class="email-label">workshop@amc.co.nz</span></a>
+          <a class="btn btn-primary" href="mailto:workshop@amc.co.nz?subject=Engineering%20job%20enquiry"><svg class="icon"><use href="#i-mail"/></svg><span class="email-label">workshop@amc.co.nz</span></a>
           <a class="btn btn-ghost" href="#contact">Get a quote <svg class="icon"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
@@ -569,8 +569,8 @@ section{padding:100px 0;position:relative}
       </div>
     </div>
     <div class="contact-actions">
-      <a class="btn btn-primary reveal" href="#" data-gmail data-user="workshop" data-domain="amc.co.nz" data-su="Engineering%20job%20enquiry" data-body="Hi%20AMC%20Engineering%20Ltd%20team%2C%0A%0AI'd%20like%20a%20quote%20for%3A%0A%0AMaterial%20(if%20known)%3A%0ARough%20measurements%3A%0AWhen%20I%20need%20it%20by%3A%0A%0AI'll%20attach%20a%20photo%20or%20drawing.%0A%0AThanks">Email us the job <svg class="icon"><use href="#i-mail"/></svg></a>
-      <p class="hint reveal">The email button opens a new message to workshop@amc.co.nz in Gmail with the details to fill in. Attach a photo or drawing if you have one.</p>
+      <a class="btn btn-primary reveal" href="mailto:workshop@amc.co.nz?subject=Engineering%20job%20enquiry&amp;body=Hi%20AMC%20Engineering%20Ltd%20team%2C%0D%0A%0D%0AI'd%20like%20a%20quote%20for%3A%0D%0A%0D%0AMaterial%20(if%20known)%3A%0D%0ARough%20measurements%3A%0D%0AWhen%20I%20need%20it%20by%3A%0D%0A%0D%0AI'll%20attach%20a%20photo%20or%20drawing.%0D%0A%0D%0AThanks">Email us the job <svg class="icon"><use href="#i-mail"/></svg></a>
+      <p class="hint reveal">The email button opens a new message to workshop@amc.co.nz in your email app with the details to fill in. Attach a photo or drawing if you have one.</p>
     </div>
   </div>
   <div class="wrap branch" id="havelock">
@@ -655,7 +655,6 @@ if('IntersectionObserver' in window&&!reduce){
   targets.forEach(function(el){el.classList.add('in');});
 }
 
-document.querySelectorAll('a[data-gmail]').forEach(function(a){var to=a.getAttribute('data-user')+'@'+a.getAttribute('data-domain');a.href='https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(to)+'&su='+(a.getAttribute('data-su')||'')+'&body='+(a.getAttribute('data-body')||'');a.target='_blank';a.rel='noopener';});
 document.querySelectorAll('a[data-mail]').forEach(function(a){var to=a.getAttribute('data-user')+'@'+a.getAttribute('data-domain');a.href='mailto:'+to;a.textContent=to;});
 
 document.getElementById('year').textContent=new Date().getFullYear();
